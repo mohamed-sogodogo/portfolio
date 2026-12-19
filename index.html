@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mohamed Sogodogo | Développeur Java Full Stack</title>
+    <meta name="description" content="Portfolio de Mohamed Sogodogo, développeur Java Full Stack : Spring Boot, Angular et React. 5 ans d’expérience dans l’assurance et la logistique." />
+    <!-- Aperçu du lien sur LinkedIn, WhatsApp… : si l'adresse du site change, corrige-la ici. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:url" content="https://mohamed-sogodogo.vercel.app/" />
+    <meta property="og:title" content="Mohamed Sogodogo | Développeur Java Full Stack" />
+    <meta property="og:description" content="Spring Boot, Angular et React. 5 ans d’expérience dans l’assurance et la logistique." />
+    <meta property="og:image" content="https://mohamed-sogodogo.vercel.app/apercu.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Mohamed Sogodogo, développeur Java Full Stack" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Ovo&display=swap" rel="stylesheet" />
+    <script>
+      // Applique le thème avant l'affichage pour éviter un flash blanc.
+      const saved = localStorage.getItem('theme')
+      if (saved === 'dark' || (!saved && matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.classList.add('dark')
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

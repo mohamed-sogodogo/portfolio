@@ -1,0 +1,56 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: 'Outfit', ui-sans-serif, system-ui, sans-serif;
+  --font-serif: 'Ovo', Georgia, serif;
+  --color-accent: #e11d48;
+  --color-night: #11001f;
+  --color-night-soft: #2a004a;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  @apply bg-white font-sans text-gray-800 antialiased dark:bg-night dark:text-gray-100;
+}
+
+@utility section-title {
+  @apply text-center font-serif text-4xl sm:text-5xl;
+}
+
+@utility section-kicker {
+  @apply mb-2 text-center font-serif text-lg text-gray-500 dark:text-gray-400;
+}
+
+@utility btn {
+  @apply inline-flex items-center gap-2 rounded-full border px-7 py-3 text-sm font-medium transition;
+}
+
+@utility btn-dark {
+  @apply btn border-gray-900 bg-gray-900 text-white hover:bg-gray-700 dark:border-white dark:bg-white dark:text-gray-900 dark:hover:bg-gray-200;
+}
+
+@utility btn-light {
+  @apply btn border-gray-400 hover:bg-gray-100 dark:border-white/40 dark:hover:bg-night-soft;
+}
+
+@utility card {
+  @apply rounded-2xl border border-gray-300 p-6 transition hover:-translate-y-1 hover:shadow-[4px_4px_0_#000] dark:border-white/30 dark:hover:bg-night-soft dark:hover:shadow-[4px_4px_0_#fff];
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}
